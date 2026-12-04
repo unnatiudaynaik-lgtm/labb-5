@@ -1,2 +1,6 @@
 5th program
+<<<<<<< HEAD
 changes in file
+=======
+hello git
+>>>>>>> 4e24634 (changed file)
